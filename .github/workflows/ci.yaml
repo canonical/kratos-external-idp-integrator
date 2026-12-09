@@ -25,4 +25,4 @@ jobs:
     uses: canonical/identity-team/.github/workflows/charm-pull-request.yaml@4d022e894bfadee17a1ffe3baef6b9ca5cbb851b # v1.24.0
     with:
       use-charmcraftcache: false
-      juju-channels: '["3.6/stable", "4.0/stable"]'
+      juju-channels: '["3.6/stable", "4/stable"]'
